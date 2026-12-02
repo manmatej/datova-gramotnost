@@ -1,0 +1,537 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="" xml:lang="">
+<head>
+  <meta charset="utf-8" />
+  <meta name="generator" content="pandoc" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes" />
+  <meta name="author" content="Mgr. Matěj Man, Ph.D." />
+  <title>Datová gramotnost</title>
+  <style>
+    code{white-space: pre-wrap;}
+    span.smallcaps{font-variant: small-caps;}
+    div.columns{display: flex; gap: min(4vw, 1.5em);}
+    div.column{flex: auto; overflow-x: auto;}
+    div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+    /* The extra [class] is a hack that increases specificity enough to
+       override a similar rule in reveal.js */
+    ul.task-list[class]{list-style: none;}
+    ul.task-list li input[type="checkbox"] {
+      font-size: inherit;
+      width: 0.8em;
+      margin: 0 0.8em 0.2em -1.6em;
+      vertical-align: middle;
+    }
+    .display.math{display: block; text-align: center; margin: 0.5rem auto;}
+    /* CSS for syntax highlighting */
+    pre > code.sourceCode { white-space: pre; position: relative; }
+    pre > code.sourceCode > span { line-height: 1.25; }
+    pre > code.sourceCode > span:empty { height: 1.2em; }
+    .sourceCode { overflow: visible; }
+    code.sourceCode > span { color: inherit; text-decoration: inherit; }
+    div.sourceCode { margin: 1em 0; }
+    pre.sourceCode { margin: 0; }
+    @media screen {
+    div.sourceCode { overflow: auto; }
+    }
+    @media print {
+    pre > code.sourceCode { white-space: pre-wrap; }
+    pre > code.sourceCode > span { display: inline-block; text-indent: -5em; padding-left: 5em; }
+    }
+    pre.numberSource code
+      { counter-reset: source-line 0; }
+    pre.numberSource code > span
+      { position: relative; left: -4em; counter-increment: source-line; }
+    pre.numberSource code > span > a:first-child::before
+      { content: counter(source-line);
+        position: relative; left: -1em; text-align: right; vertical-align: baseline;
+        border: none; display: inline-block;
+        -webkit-touch-callout: none; -webkit-user-select: none;
+        -khtml-user-select: none; -moz-user-select: none;
+        -ms-user-select: none; user-select: none;
+        padding: 0 4px; width: 4em;
+        color: #aaaaaa;
+      }
+    pre.numberSource { margin-left: 3em; border-left: 1px solid #aaaaaa;  padding-left: 4px; }
+    div.sourceCode
+      {   }
+    @media screen {
+    pre > code.sourceCode > span > a:first-child::before { text-decoration: underline; }
+    }
+    code span.al { color: #ff0000; font-weight: bold; } /* Alert */
+    code span.an { color: #60a0b0; font-weight: bold; font-style: italic; } /* Annotation */
+    code span.at { color: #7d9029; } /* Attribute */
+    code span.bn { color: #40a070; } /* BaseN */
+    code span.bu { color: #008000; } /* BuiltIn */
+    code span.cf { color: #007020; font-weight: bold; } /* ControlFlow */
+    code span.ch { color: #4070a0; } /* Char */
+    code span.cn { color: #880000; } /* Constant */
+    code span.co { color: #60a0b0; font-style: italic; } /* Comment */
+    code span.cv { color: #60a0b0; font-weight: bold; font-style: italic; } /* CommentVar */
+    code span.do { color: #ba2121; font-style: italic; } /* Documentation */
+    code span.dt { color: #902000; } /* DataType */
+    code span.dv { color: #40a070; } /* DecVal */
+    code span.er { color: #ff0000; font-weight: bold; } /* Error */
+    code span.ex { } /* Extension */
+    code span.fl { color: #40a070; } /* Float */
+    code span.fu { color: #06287e; } /* Function */
+    code span.im { color: #008000; font-weight: bold; } /* Import */
+    code span.in { color: #60a0b0; font-weight: bold; font-style: italic; } /* Information */
+    code span.kw { color: #007020; font-weight: bold; } /* Keyword */
+    code span.op { color: #666666; } /* Operator */
+    code span.ot { color: #007020; } /* Other */
+    code span.pp { color: #bc7a00; } /* Preprocessor */
+    code span.sc { color: #4070a0; } /* SpecialChar */
+    code span.ss { color: #bb6688; } /* SpecialString */
+    code span.st { color: #4070a0; } /* String */
+    code span.va { color: #19177c; } /* Variable */
+    code span.vs { color: #4070a0; } /* VerbatimString */
+    code span.wa { color: #60a0b0; font-weight: bold; font-style: italic; } /* Warning */
+  </style>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body class="plain-preview">
+<header id="title-block-header">
+<h1 class="title">Datová gramotnost</h1>
+<p class="subtitle">Materiály z workshopu • Konference VYKEV 2026</p>
+<p class="author">Mgr. Matěj Man, Ph.D.</p>
+</header>
+<nav id="TOC" role="doc-toc">
+<ul>
+<li><a href="#co-je-datová-gramotnost"
+id="toc-co-je-datová-gramotnost">Co je datová gramotnost?</a>
+<ul>
+<li><a href="#informační-gramotnost"
+id="toc-informační-gramotnost">Informační gramotnost</a></li>
+<li><a href="#datová-gramotnost-data-literacy"
+id="toc-datová-gramotnost-data-literacy">Datová gramotnost (data
+literacy)</a></li>
+<li><a href="#co-znamená-ve-škole" id="toc-co-znamená-ve-škole">Co
+znamená ve škole?</a></li>
+<li><a href="#datová-gramotnost-napříč-předměty"
+id="toc-datová-gramotnost-napříč-předměty">Datová gramotnost napříč
+předměty</a></li>
+</ul></li>
+<li><a href="#konkrétní-příklady-do-výuky"
+id="toc-konkrétní-příklady-do-výuky">Konkrétní příklady do výuky</a>
+<ul>
+<li><a href="#práce-s-pásmem-metrem-váhou-a-stopkami"
+id="toc-práce-s-pásmem-metrem-váhou-a-stopkami">Práce s pásmem, metrem,
+váhou a stopkami</a></li>
+<li><a href="#průměrný-spolužák-mini-badatelství"
+id="toc-průměrný-spolužák-mini-badatelství">Průměrný spolužák – mini
+badatelství</a></li>
+<li><a href="#průměrná-mzda-problém-průměru"
+id="toc-průměrná-mzda-problém-průměru">Průměrná mzda – problém
+průměru</a></li>
+<li><a href="#inflace-úrokové-sazby-a-investice"
+id="toc-inflace-úrokové-sazby-a-investice">Inflace, úrokové sazby a
+investice</a></li>
+<li><a href="#vyúčtování-za-elektřinu"
+id="toc-vyúčtování-za-elektřinu">Vyúčtování za elektřinu</a></li>
+</ul></li>
+<li><a href="#kde-hledat-data" id="toc-kde-hledat-data">Kde hledat
+data</a>
+<ul>
+<li><a href="#rozpočty-obcí-demografie-a-smlouvy"
+id="toc-rozpočty-obcí-demografie-a-smlouvy">Rozpočty obcí, demografie a
+smlouvy</a></li>
+<li><a href="#životní-prostředí" id="toc-životní-prostředí">Životní
+prostředí</a></li>
+<li><a href="#český-statistický-úřad-a-čhmú"
+id="toc-český-statistický-úřad-a-čhmú">Český statistický úřad a
+ČHMÚ</a></li>
+</ul></li>
+<li><a href="#bezplatný-software" id="toc-bezplatný-software">Bezplatný
+software</a>
+<ul>
+<li><a href="#r-a-rstudio" id="toc-r-a-rstudio">R a RStudio</a></li>
+<li><a href="#qgis" id="toc-qgis">QGIS</a></li>
+</ul></li>
+<li><a href="#r-v-datové-gramotnosti-prostor-pro-další-doplnění"
+id="toc-r-v-datové-gramotnosti-prostor-pro-další-doplnění">R v datové
+gramotnosti – prostor pro další doplnění</a>
+<ul>
+<li><a href="#proč-má-r-ve-výuce-smysl"
+id="toc-proč-má-r-ve-výuce-smysl">Proč má R ve výuce smysl?</a></li>
+<li><a href="#ukázka-1-průměrná-versus-typická-mzda"
+id="toc-ukázka-1-průměrná-versus-typická-mzda">Ukázka 1: průměrná versus
+typická mzda</a></li>
+<li><a href="#ukázka-2-malý-soubor-školních-měření"
+id="toc-ukázka-2-malý-soubor-školních-měření">Ukázka 2: malý soubor
+školních měření</a></li>
+</ul></li>
+<li><a href="#qgis-v-datové-gramotnosti-prostor-pro-další-doplnění"
+id="toc-qgis-v-datové-gramotnosti-prostor-pro-další-doplnění">QGIS v
+datové gramotnosti – prostor pro další doplnění</a>
+<ul>
+<li><a href="#co-se-s-qgis-učíme" id="toc-co-se-s-qgis-učíme">Co se s
+QGIS učíme?</a></li>
+<li><a href="#námět-1-naše-obec-v-datech"
+id="toc-námět-1-naše-obec-v-datech">Námět 1: naše obec v datech</a></li>
+<li><a href="#námět-2-počasí-v-našem-okolí"
+id="toc-námět-2-počasí-v-našem-okolí">Námět 2: počasí v našem
+okolí</a></li>
+</ul></li>
+<li><a href="#zdroje-materiály-a-kontakt"
+id="toc-zdroje-materiály-a-kontakt">Zdroje, materiály a kontakt</a></li>
+</ul>
+</nav>
+<div class="brand">
+<img src="assets/chaloupky-logo.jpg" alt="Chaloupky – Učíme řeči přírody" class="brand-logo">
+</div>
+<p><strong>Konference VYKEV 2026, 4. 11. 2026</strong><br />
+<strong>Autor:</strong> Mgr. Matěj Man, Ph.D.<br />
+<strong>Chaloupky Kněžice • Botanický ústav AV ČR, v. v.
+i.</strong><br />
+<strong>Kontakt:</strong> <a
+href="mailto:matej.man@chaloupky.cz">matej.man@chaloupky.cz</a></p>
+<blockquote>
+<p><strong>Materiály z workshopu:</strong> <a
+href="https://drive.google.com/drive/folders/1dzPMYtkjmJXgx9AeEu3Gt-eiwYzE2zA4?usp=sharing">Otevřít
+složku na Google Drive</a><br />
+<a href="materialy/Man_datova_gramotnost_pdf.pdf">Původní prezentace
+(PDF)</a> · <a
+href="materialy/Datova_gramotnost_handout_A4.pdf">Jednostránkový handout
+s QR kódy (PDF)</a></p>
+</blockquote>
+<p>Tento web vychází z prezentace <strong>Datová gramotnost</strong> na
+konferenci VYKEV 2026. Obsah snímků je převeden do tematických kapitol,
+aby jej bylo možné používat jako rozcestník při výuce a dále rozšiřovat.
+Poslední dvě kapitoly věnované <strong>R</strong> a
+<strong>QGIS</strong> jsou nové, rozpracované náměty pro další
+doplňování.</p>
+<h2 id="co-je-datová-gramotnost">Co je datová gramotnost?</h2>
+<h3 id="informační-gramotnost">Informační gramotnost</h3>
+<p>Znamená umět správně získávat a používat informace z různých zdrojů a
+médií tak, aby byly spolehlivé a relevantní pro naše rozhodování.</p>
+<h3 id="datová-gramotnost-data-literacy">Datová gramotnost (data
+literacy)</h3>
+<p>Je součástí schopnosti porozumět informacím: schopnost data
+<strong>najít, pochopit je a správně s nimi zacházet</strong>. Zahrnuje
+také dovednosti potřebné k pochopení a analýze dat.</p>
+<h3 id="co-znamená-ve-škole">Co znamená ve škole?</h3>
+<p>Ve školním kontextu znamená datová gramotnost více než jen čtení
+grafů nebo počítání průměrů. Patří sem zejména:</p>
+<ul>
+<li>porozumění tomu, <strong>jak a kým jsou data
+shromažďována</strong>;</li>
+<li>kladení otázek, <strong>co data ukazují a co
+neukazují</strong>;</li>
+<li>analýza vztahů a vyvozování <strong>závěrů založených na
+důkazech</strong>;</li>
+<li>rozpoznávání <strong>zkreslení</strong> při sběru nebo interpretaci
+dat;</li>
+<li>zvažování <strong>etického používání dat</strong>, zejména osobních
+údajů.</li>
+</ul>
+<p>Zdroj ke snímku 3: <a
+href="https://nces.ed.gov/Pubs2024/NFES2024079.pdf">NCES – publikace k
+datové gramotnosti (PDF)</a>.</p>
+<h3 id="datová-gramotnost-napříč-předměty">Datová gramotnost napříč
+předměty</h3>
+<ul>
+<li><strong>Matematika:</strong> analyzovat reálné datové soubory a ptát
+se: „Jaké trendy v těchto datech vidíme?“ nebo „Co v těchto informacích
+může chybět?“</li>
+<li><strong>Přírodovědné předměty:</strong> navrhovat jednoduchá
+šetření, sbírat data a zvažovat proměnlivost a možná zkreslení v
+pokusech.</li>
+<li><strong>Český jazyk a literatura:</strong> kriticky posuzovat
+používání dat v argumentačních textech, reklamách a médiích.</li>
+<li><strong>Společenské vědy:</strong> interpretovat historická či
+demografická data, ptát se na zdroje a diskutovat o využití dat při
+rozhodování.</li>
+</ul>
+<p>Zdroj ke snímku 4: <a
+href="https://www.eschoolnews.com/innovative-teaching/2025/04/23/k-12-educators-must-prioritize-data-literacy/">Proč
+školy potřebují datovou gramotnost – eSchool News</a>.</p>
+<h2 id="konkrétní-příklady-do-výuky">Konkrétní příklady do výuky</h2>
+<p>Příklady z prezentace kombinují <strong>aktivní měření, popisnou
+statistiku, ekonomická data, spotřebu energií a práci s otevřenými
+daty</strong>.</p>
+<h3 id="práce-s-pásmem-metrem-váhou-a-stopkami">Práce s pásmem, metrem,
+váhou a stopkami</h3>
+<p>Začít můžeme jednoduchými úlohami, ve kterých žáci nejdřív odhadují a
+pak své odhady ověřují:</p>
+<ul>
+<li>Kolik váží jablko nebo ořech? <strong>Tipni a pak
+ověř.</strong></li>
+<li>Jak zvážit jedno zrnko rýže? Jak určit tloušťku jednoho listu
+papíru?</li>
+<li>Kolik měří strom?</li>
+<li>Urči pomocí pásma délku <strong>18,4 m</strong>.</li>
+<li>Kolik dřepů zvládneš za <strong>30 sekund</strong>?</li>
+</ul>
+<p>Důležité je nejen naměřit hodnotu, ale také přemýšlet o
+<strong>jednotkách, přesnosti a opakování měření</strong>.</p>
+<h3 id="průměrný-spolužák-mini-badatelství">Průměrný spolužák – mini
+badatelství</h3>
+<p><strong>Pomůcky:</strong> metr, stopky, papír a tužka.</p>
+<p>Cílem je zjistit, jak si jako třída „průměrně“ stojíme. Dvojice
+respondentů je obvykle málo, měřit všechny zase může být zdlouhavé:
+otevírá se otázka <strong>velikosti a reprezentativnosti
+vzorku</strong>.</p>
+<p>Žáci sami vymýšlejí výzkumné otázky, například:</p>
+<ul>
+<li>průměrný věk nebo výška;</li>
+<li>počet sourozenců či zájmových kroužků;</li>
+<li>výše kapesného;</li>
+<li>počet hodin u TV nebo počítače;</li>
+<li>počet přeskoků přes švihadlo za minutu, dřepů za minutu či délka
+zadržení dechu.</li>
+</ul>
+<p>Každý žák je <strong>výzkumníkem</strong> u vlastní otázky a současně
+<strong>účastníkem šetření</strong> u otázek ostatních. Výsledky
+společně diskutujeme:</p>
+<ul>
+<li>Co vlastně znamená „průměrně <strong>1,5 sourozence</strong>“?</li>
+<li>Jaké jsou <strong>minimum, maximum a rozptyl</strong>?</li>
+<li>Co průměr říká? A co důležitého se z něj nedozvíme?</li>
+</ul>
+<p><em>Doplnění pro práci ve škole:</em> U osobních otázek si předem
+určete, co vůbec má smysl sbírat, zda je účast dobrovolná a jak data
+anonymizovat. Ne každá otázka je pro školní šetření vhodná.</p>
+<h3 id="průměrná-mzda-problém-průměru">Průměrná mzda – problém
+průměru</h3>
+<p><strong>Modelový příklad ze snímku 8:</strong> Ve firmě pracuje deset
+lidí. Jeden ředitel bere <strong>340 000 Kč</strong> měsíčně, devět
+dělníků po <strong>40 000 Kč</strong>. Průměrná měsíční mzda firmy
+vychází <strong>70 000 Kč</strong>, ačkoli devět z deseti lidí vydělává
+pod touto hodnotou.</p>
+<p>Téma k diskusi: <strong>Stačí znát průměr?</strong> Jak by příběh
+doplnil medián, minimum nebo rozdělení mezd?</p>
+<p>Odkazy z prezentace:</p>
+<ul>
+<li><a href="https://www.kurzy.cz/makroekonomika/mzdy/2026/">Průměrná
+mzda v ČR (údaje pro rok 2026) – Kurzy.cz</a></li>
+<li><a href="https://www.kurzy.cz/mzdy/">Mzdy podle oboru, pohlaví a
+dalších kategorií – Kurzy.cz</a></li>
+<li><a
+href="https://www.kurzy.cz/kalkulacka/vypocet-ciste-mzdy/">Kalkulačka
+hrubé a čisté mzdy – Kurzy.cz</a></li>
+</ul>
+<h3 id="inflace-úrokové-sazby-a-investice">Inflace, úrokové sazby a
+investice</h3>
+<p><strong>Představte si, že máte 100 000 Kč. Co se stane,
+když…</strong></p>
+<ul>
+<li>Peníze necháte <strong>10 nebo 20 let doma v obálce</strong>?</li>
+<li>Peníze vložíte do akcií, dluhopisů nebo zlata?</li>
+<li>Zohledníte inflaci a kupní sílu peněz?</li>
+</ul>
+<p>K dalším otázkám patří hypotéka <strong>1 000 000 Kč s úrokovou
+sazbou 5 %</strong>, možnost vyššího výnosu a vliv inflace na reálnou
+hodnotu splátek.</p>
+<ul>
+<li><a
+href="https://www.seznamzpravy.cz/clanek/audio-podcast-ve-vate-sporak-jako-falesny-pocit-bezpeci-kolik-zbylo-za-deset-let-ze-100-tisic-317759">Spořák
+jako falešný pocit bezpečí: kolik zbylo ze 100 tisíc – Seznam
+Zprávy</a></li>
+<li><a href="https://mojefinancnisvoboda.cz/cs/what-if-i-invested">„What
+if I invested?“ – interaktivní model investování</a></li>
+</ul>
+<p><em>Výuková otázka:</em> Jaký je rozdíl mezi nominální částkou a
+skutečnou kupní silou? Historické výnosy nezaručují budoucí
+výsledky.</p>
+<h3 id="vyúčtování-za-elektřinu">Vyúčtování za elektřinu</h3>
+<p>Vezměte (anonymizovanou) kopii vyúčtování za elektřinu a
+porovnávejte:</p>
+<ul>
+<li>tarify, fixace a spotové ceny;</li>
+<li>byt versus rodinný dům;</li>
+<li>vytápění elektřinou versus jiné vytápění;</li>
+<li>domácnosti se solární elektrárnou a bez ní.</li>
+</ul>
+<p>Otázky k práci s daty:</p>
+<ul>
+<li>Z čeho se skládá cena elektřiny?</li>
+<li>Jak se měnily aktuální a historické ceny?</li>
+<li>Jaká je průměrná spotřeba v rodinném domě a v bytě?</li>
+</ul>
+<p>Odkazy skryté pod položkami na snímku 10:</p>
+<ul>
+<li><a
+href="https://www.cezakademie.cz/cs/clanky/vyvoj-ceny-elektriny-kdo-ji-urcuje-a-jaky-je-vyhled-do-budoucna-220066">Z
+čeho se skládá a jak se vyvíjí cena elektřiny – ČEZ Akademie</a></li>
+<li><a
+href="https://kalkulator.tzb-info.cz/cz/vyvoj-celkovych-cen-elektriny">Historický
+vývoj celkových cen elektřiny – TZB-info</a></li>
+<li><a
+href="https://www.cezakademie.cz/cs/clanky/jaka-je-prumerna-spotreba-elektriny-v-rodinnem-dome-236597">Průměrná
+spotřeba elektřiny v rodinném domě – ČEZ Akademie</a></li>
+<li><a
+href="https://www.cezakademie.cz/cs/clanky/prumerna-spotreba-elektriny-v-bytech-21-a-31-jak-usetrit-208667">Průměrná
+spotřeba elektřiny v bytě – ČEZ Akademie</a></li>
+</ul>
+<p><em>Doplnění pro práci ve škole:</em> Před sdílením účtů odstraňte
+jména, adresy, identifikátory odběrných míst a další osobní údaje.</p>
+<h2 id="kde-hledat-data">Kde hledat data</h2>
+<h3 id="rozpočty-obcí-demografie-a-smlouvy">Rozpočty obcí, demografie a
+smlouvy</h3>
+<ul>
+<li><strong><a href="https://www.dataobce.cz/">Data obcí</a></strong> –
+obecní rozpočty a demografické údaje. Co se ve vaší obci změnilo a s čím
+to může souviset?</li>
+<li><strong><a href="https://smlouvy.gov.cz/vyhledavani">Registr
+smluv</a></strong> – vyhledávání veřejně zveřejňovaných smluv, prostor
+pro ověřování a veřejnou kontrolu.</li>
+</ul>
+<h3 id="životní-prostředí">Životní prostředí</h3>
+<ul>
+<li><strong><a href="https://portal.cenia.cz/eiasea/view/eia100_cr">EIA
+– posuzování vlivů na životní prostředí</a></strong> – velké projekty v
+okolí a jejich posuzování.</li>
+<li><strong><a
+href="https://znecistovatele.cz/">Znečišťovatelé.cz</a></strong> –
+přehled a vizualizace údajů z Integrovaného registru znečišťování.</li>
+</ul>
+<h3 id="český-statistický-úřad-a-čhmú">Český statistický úřad a
+ČHMÚ</h3>
+<p><strong>Český statistický úřad (ČSÚ):</strong></p>
+<ul>
+<li><a href="https://data.csu.gov.cz/datastat">DataStat – interaktivní
+aktuální datové sady</a> (v prezentaci uvedeno období přibližně
+2013–2026).</li>
+<li><a
+href="https://csu.gov.cz/produkty/cesko-od-roku-1989-v-cislech-aktualizace-27-8-2026#03">Česko
+od roku 1989 v číslech</a> – historická data a tabulky.</li>
+</ul>
+<p><strong>Český hydrometeorologický ústav (ČHMÚ):</strong></p>
+<ul>
+<li><a href="https://opendata.chmi.cz/">Otevřená data o počasí</a> –
+podle prezentace data od roku 1960.</li>
+<li><a
+href="https://www.chmi.cz/namerena-data/umisteni-mericich-stanic/meteorologicke?c=50.0000,15.8258,7.2429&amp;l=kraje,vse,ZTM">Umístění
+meteorologických měřicích stanic</a>.</li>
+</ul>
+<p><em>Námět:</em> Najděte údaje pro vlastní obec či nejbližší
+meteorologickou stanici. Zeptejte se, jak byla data pořízena, co přesně
+znamenají a co z nich nelze určit.</p>
+<h2 id="bezplatný-software">Bezplatný software</h2>
+<h3 id="r-a-rstudio">R a RStudio</h3>
+<p>R je nástroj pro <strong>analýzu dat, statistické výpočty a
+vizualizace</strong>. RStudio poskytuje pohodlné prostředí pro psaní a
+spouštění kódu i tvorbu R Markdownu.</p>
+<ul>
+<li><a href="https://cran.r-project.org/">Stáhnout R (CRAN)</a></li>
+<li><a href="https://docs.posit.co/ide/user/download.html">Stáhnout
+RStudio</a></li>
+</ul>
+<h3 id="qgis">QGIS</h3>
+<p>QGIS slouží ke <strong>zpracování a vizualizaci geografických
+dat</strong>, prostorovým analýzám a tvorbě map.</p>
+<ul>
+<li><a href="https://qgis.org/download/">Stáhnout QGIS</a></li>
+</ul>
+<hr />
+<h2 id="r-v-datové-gramotnosti-prostor-pro-další-doplnění">R v datové
+gramotnosti – prostor pro další doplnění</h2>
+<p><em>Tato a následující kapitola jsou nově navrženým rozšířením,
+nejsou doslovným obsahem původní prezentace. Příklady jsou záměrně
+jednoduché a fungují bez dalších R balíčků.</em></p>
+<h3 id="proč-má-r-ve-výuce-smysl">Proč má R ve výuce smysl?</h3>
+<p>V R můžeme jednoduše přejít od <strong>sběru dat</strong> přes jejich
+<strong>kontrolu a analýzu</strong> až po <strong>graf a
+interpretaci</strong>. Postup je navíc opakovatelný: když se změní data,
+stejný kód umožní aktualizovat výstup.</p>
+<h3 id="ukázka-1-průměrná-versus-typická-mzda">Ukázka 1: průměrná versus
+typická mzda</h3>
+<p>Převeďme modelovou firmu z prezentace do R. Kolik vychází průměr a
+medián?</p>
+<div class="sourceCode" id="cb1"><pre class="sourceCode r"><code class="sourceCode r"><span id="cb1-1"><a href="#cb1-1" aria-hidden="true" tabindex="-1"></a>mzdy <span class="ot">&lt;-</span> <span class="fu">c</span>(<span class="fu">rep</span>(<span class="dv">40000</span>, <span class="dv">9</span>), <span class="dv">340000</span>)</span>
+<span id="cb1-2"><a href="#cb1-2" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb1-3"><a href="#cb1-3" aria-hidden="true" tabindex="-1"></a><span class="fu">c</span>(</span>
+<span id="cb1-4"><a href="#cb1-4" aria-hidden="true" tabindex="-1"></a>  <span class="at">prumer =</span> <span class="fu">mean</span>(mzdy),</span>
+<span id="cb1-5"><a href="#cb1-5" aria-hidden="true" tabindex="-1"></a>  <span class="at">median =</span> <span class="fu">median</span>(mzdy),</span>
+<span id="cb1-6"><a href="#cb1-6" aria-hidden="true" tabindex="-1"></a>  <span class="at">minimum =</span> <span class="fu">min</span>(mzdy),</span>
+<span id="cb1-7"><a href="#cb1-7" aria-hidden="true" tabindex="-1"></a>  <span class="at">maximum =</span> <span class="fu">max</span>(mzdy)</span>
+<span id="cb1-8"><a href="#cb1-8" aria-hidden="true" tabindex="-1"></a>)</span></code></pre></div>
+<p>Stejné hodnoty můžeme znázornit grafem:</p>
+<div class="sourceCode" id="cb2"><pre class="sourceCode r"><code class="sourceCode r"><span id="cb2-1"><a href="#cb2-1" aria-hidden="true" tabindex="-1"></a><span class="fu">barplot</span>(</span>
+<span id="cb2-2"><a href="#cb2-2" aria-hidden="true" tabindex="-1"></a>  mzdy,</span>
+<span id="cb2-3"><a href="#cb2-3" aria-hidden="true" tabindex="-1"></a>  <span class="at">names.arg =</span> <span class="fu">paste0</span>(<span class="st">&quot;Z&quot;</span>, <span class="fu">seq_along</span>(mzdy)),</span>
+<span id="cb2-4"><a href="#cb2-4" aria-hidden="true" tabindex="-1"></a>  <span class="at">col =</span> <span class="fu">c</span>(<span class="fu">rep</span>(<span class="st">&quot;#6B9199&quot;</span>, <span class="dv">9</span>), <span class="st">&quot;#F6B51A&quot;</span>),</span>
+<span id="cb2-5"><a href="#cb2-5" aria-hidden="true" tabindex="-1"></a>  <span class="at">border =</span> <span class="cn">NA</span>,</span>
+<span id="cb2-6"><a href="#cb2-6" aria-hidden="true" tabindex="-1"></a>  <span class="at">ylab =</span> <span class="st">&quot;Měsíční mzda (Kč)&quot;</span>,</span>
+<span id="cb2-7"><a href="#cb2-7" aria-hidden="true" tabindex="-1"></a>  <span class="at">xlab =</span> <span class="st">&quot;Zaměstnanec&quot;</span>,</span>
+<span id="cb2-8"><a href="#cb2-8" aria-hidden="true" tabindex="-1"></a>  <span class="at">main =</span> <span class="st">&quot;Modelový příklad: mzdy v desetihlavé firmě&quot;</span></span>
+<span id="cb2-9"><a href="#cb2-9" aria-hidden="true" tabindex="-1"></a>)</span>
+<span id="cb2-10"><a href="#cb2-10" aria-hidden="true" tabindex="-1"></a><span class="fu">abline</span>(<span class="at">h =</span> <span class="fu">mean</span>(mzdy), <span class="at">col =</span> <span class="st">&quot;#C64842&quot;</span>, <span class="at">lwd =</span> <span class="dv">2</span>, <span class="at">lty =</span> <span class="dv">2</span>)</span>
+<span id="cb2-11"><a href="#cb2-11" aria-hidden="true" tabindex="-1"></a><span class="fu">legend</span>(</span>
+<span id="cb2-12"><a href="#cb2-12" aria-hidden="true" tabindex="-1"></a>  <span class="st">&quot;topleft&quot;</span>, <span class="st">&quot;Průměr = 70 000 Kč&quot;</span>,</span>
+<span id="cb2-13"><a href="#cb2-13" aria-hidden="true" tabindex="-1"></a>  <span class="at">col =</span> <span class="st">&quot;#C64842&quot;</span>, <span class="at">lty =</span> <span class="dv">2</span>, <span class="at">lwd =</span> <span class="dv">2</span>, <span class="at">bty =</span> <span class="st">&quot;n&quot;</span></span>
+<span id="cb2-14"><a href="#cb2-14" aria-hidden="true" tabindex="-1"></a>)</span></code></pre></div>
+<p><strong>Otázky pro žáky:</strong> Která hodnota lépe popisuje mzdu
+většiny zaměstnanců? Proč nestačí jeden ukazatel?</p>
+<h3 id="ukázka-2-malý-soubor-školních-měření">Ukázka 2: malý soubor
+školních měření</h3>
+<p>Následující <strong>fiktivní</strong> hodnoty výšky ukazují, co lze
+zjistit i bez komplikovaného softwaru.</p>
+<div class="sourceCode" id="cb3"><pre class="sourceCode r"><code class="sourceCode r"><span id="cb3-1"><a href="#cb3-1" aria-hidden="true" tabindex="-1"></a>vysky_cm <span class="ot">&lt;-</span> <span class="fu">c</span>(<span class="dv">153</span>, <span class="dv">158</span>, <span class="dv">160</span>, <span class="dv">163</span>, <span class="dv">165</span>, <span class="dv">165</span>, <span class="dv">170</span>, <span class="dv">175</span>)</span>
+<span id="cb3-2"><a href="#cb3-2" aria-hidden="true" tabindex="-1"></a><span class="fu">summary</span>(vysky_cm)</span>
+<span id="cb3-3"><a href="#cb3-3" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb3-4"><a href="#cb3-4" aria-hidden="true" tabindex="-1"></a><span class="fu">hist</span>(</span>
+<span id="cb3-5"><a href="#cb3-5" aria-hidden="true" tabindex="-1"></a>  vysky_cm,</span>
+<span id="cb3-6"><a href="#cb3-6" aria-hidden="true" tabindex="-1"></a>  <span class="at">breaks =</span> <span class="fu">seq</span>(<span class="dv">150</span>, <span class="dv">180</span>, <span class="at">by =</span> <span class="dv">5</span>),</span>
+<span id="cb3-7"><a href="#cb3-7" aria-hidden="true" tabindex="-1"></a>  <span class="at">col =</span> <span class="st">&quot;#6B9199&quot;</span>, <span class="at">border =</span> <span class="st">&quot;white&quot;</span>,</span>
+<span id="cb3-8"><a href="#cb3-8" aria-hidden="true" tabindex="-1"></a>  <span class="at">main =</span> <span class="st">&quot;Ukázkové výšky žáků (fiktivní údaje)&quot;</span>,</span>
+<span id="cb3-9"><a href="#cb3-9" aria-hidden="true" tabindex="-1"></a>  <span class="at">xlab =</span> <span class="st">&quot;Výška (cm)&quot;</span>, <span class="at">ylab =</span> <span class="st">&quot;Počet&quot;</span></span>
+<span id="cb3-10"><a href="#cb3-10" aria-hidden="true" tabindex="-1"></a>)</span></code></pre></div>
+<p>K dalšímu rozšíření: import vlastního CSV souboru, chybějící údaje,
+odlehlé hodnoty, rozdíl mezi korelací a kauzalitou a vlastní datový
+projekt žáků.</p>
+<h2 id="qgis-v-datové-gramotnosti-prostor-pro-další-doplnění">QGIS v
+datové gramotnosti – prostor pro další doplnění</h2>
+<h3 id="co-se-s-qgis-učíme">Co se s QGIS učíme?</h3>
+<p>Mapa je také <strong>zobrazení dat</strong>. QGIS umožňuje propojit
+čísla s konkrétním místem, porovnávat regiony a přemýšlet o tom, zda
+mapová vizualizace něco nezkresluje.</p>
+<p>Na další postupy lze navázat také z tvých starších podkladů: <a
+href="https://manmatej.github.io/rvvz2025/#qgis">Mapy v 21. století –
+kapitola QGIS (RVVZ 2025)</a>.</p>
+<h3 id="námět-1-naše-obec-v-datech">Námět 1: naše obec v datech</h3>
+<ol type="1">
+<li>Vyberte ukazatel z <a href="https://www.dataobce.cz/">Data obcí</a>
+– například počet obyvatel nebo údaj z rozpočtu.</li>
+<li>Získejte vhodná <strong>prostorová data obcí</strong> a ověřte, že
+tabulka i mapa používají kompatibilní identifikátor obce.</li>
+<li>V QGIS propojte tabulková a prostorová data a vytvořte tematickou
+mapu.</li>
+<li>Zkuste změnit barvy, počet tříd a způsob klasifikace. <strong>Mění
+se tím dojem z dat?</strong></li>
+</ol>
+<h3 id="námět-2-počasí-v-našem-okolí">Námět 2: počasí v našem okolí</h3>
+<ol type="1">
+<li>Najděte nejbližší meteorologické stanice na <a
+href="https://www.chmi.cz/namerena-data/umisteni-mericich-stanic/meteorologicke?c=50.0000,15.8258,7.2429&amp;l=kraje,vse,ZTM">mapě
+ČHMÚ</a>.</li>
+<li>Vyhledejte odpovídající časové řady v <a
+href="https://opendata.chmi.cz/">otevřených datech ČHMÚ</a>.</li>
+<li>Zobrazte stanice na mapě a porovnejte jejich nadmořské výšky a
+měřená data.</li>
+<li>Diskutujte, proč nelze jednu stanici automaticky považovat za
+reprezentativní pro celou obec.</li>
+</ol>
+<p><strong>Při tvorbě map vždy kontrolujte:</strong> zdroj a datum dat,
+souřadnicový systém, jednotky, legendu, měřítko a vhodnost barevné
+škály.</p>
+<p><em>K dalšímu doplnění:</em> podrobný postup s obrázky z QGIS,
+ukázkové soubory, pracovní list a případně propojení R + QGIS.</p>
+<hr />
+<h2 id="zdroje-materiály-a-kontakt">Zdroje, materiály a kontakt</h2>
+<ul>
+<li><a
+href="https://drive.google.com/drive/folders/1dzPMYtkjmJXgx9AeEu3Gt-eiwYzE2zA4?usp=sharing">Složka
+se všemi materiály workshopu</a></li>
+<li><a href="materialy/Man_datova_gramotnost_pdf.pdf">Původní prezentace
+(PDF)</a></li>
+<li><a href="materialy/Datova_gramotnost_handout_A4.pdf">Handout se
+všemi QR odkazy (PDF)</a></li>
+<li>Kontakt: <a
+href="mailto:matej.man@chaloupky.cz">matej.man@chaloupky.cz</a></li>
+</ul>
+<p><em>Poznámka:</em> Popis webových zdrojů vychází ze snímků prezentace
+ze dne 4. 11. 2026. Odkazy a dostupnost aktuálních dat se mohou v čase
+měnit.</p>
+</body>
+</html>
