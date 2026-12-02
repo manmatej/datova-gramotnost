@@ -1,7 +1,6 @@
 ---
-title: "Datová gramotnost"
-subtitle: "Materiály z workshopu • Konference VYKEV 2026"
-author: "Mgr. Matěj Man, Ph.D."
+title: "Jak využít otevřená data ve výuce"
+subtitle: "Workshop pro učitele II. st. ZŠ a SŠ"
 output:
   html_document:
     toc: true
@@ -18,52 +17,47 @@ output:
 knitr::opts_chunk$set(echo = TRUE, warning = FALSE, message = FALSE)
 ```
 
-<div class="brand"><img src="assets/chaloupky-logo.jpg" alt="Chaloupky – Učíme řeči přírody" class="brand-logo"></div>
+<div style="text-align:left"><img src="assets/chaloupky-logo.jpg" class="brand-logo"></div>
 
-**Konference VYKEV 2026, 4. 11. 2026**  
-**Autor:** Mgr. Matěj Man, Ph.D.  
-**Chaloupky Kněžice • Botanický ústav AV ČR, v. v. i.**  
-**Kontakt:** [matej.man@chaloupky.cz](mailto:matej.man@chaloupky.cz)
+> **Krajský úřad Kraje Vysočina 8. a 1O. 12. 2026**  
+> **Autor:** Mgr. Matěj Man, Ph.D.  
+> **Chaloupky Kněžice • Botanický ústav AV ČR, v. v. i.**  
+> **Kontakt:** [matej.man@chaloupky.cz](mailto:matej.man@chaloupky.cz)
 
-> **Materiály z workshopu:** [Otevřít složku na Google Drive](https://drive.google.com/drive/folders/1dzPMYtkjmJXgx9AeEu3Gt-eiwYzE2zA4?usp=sharing)  
-> [Původní prezentace (PDF)](materialy/Man_datova_gramotnost_pdf.pdf) · [Jednostránkový handout s QR kódy (PDF)](materialy/Datova_gramotnost_handout_A4.pdf)
 
-Tento web vychází z prezentace **Datová gramotnost** na konferenci VYKEV 2026. Obsah snímků je převeden do tematických kapitol, aby jej bylo možné používat jako rozcestník při výuce a dále rozšiřovat. Poslední dvě kapitoly věnované **R** a **QGIS** jsou nové, rozpracované náměty pro další doplňování.
+## Datová gramotnost
 
-## Co je datová gramotnost?
+**Informační gramotnost**
 
-### Informační gramotnost
+...znamená umět správně získávat a používat informace z různých zdrojů a médií tak, aby byly spolehlivé a relevantní pro naše rozhodování.
 
-Znamená umět správně získávat a používat informace z různých zdrojů a médií tak, aby byly spolehlivé a relevantní pro naše rozhodování.
+**Datová gramotnost (data literacy)**
 
-### Datová gramotnost (data literacy)
-
-Je součástí schopnosti porozumět informacím: schopnost data **najít, pochopit je a správně s nimi zacházet**. Zahrnuje také dovednosti potřebné k pochopení a analýze dat.
-
-### Co znamená ve škole?
+..je součástí schopnosti porozumět informacím: schopnost data najít, pochopit je a správně s nimi zacházet. 
 
 Ve školním kontextu znamená datová gramotnost více než jen čtení grafů nebo počítání průměrů. Patří sem zejména:
 
-- porozumění tomu, **jak a kým jsou data shromažďována**;
-- kladení otázek, **co data ukazují a co neukazují**;
-- analýza vztahů a vyvozování **závěrů založených na důkazech**;
-- rozpoznávání **zkreslení** při sběru nebo interpretaci dat;
-- zvažování **etického používání dat**, zejména osobních údajů.
+**Ve škole**
 
-Zdroj ke snímku 3: [NCES – publikace k datové gramotnosti (PDF)](https://nces.ed.gov/Pubs2024/NFES2024079.pdf).
+- porozumění tomu, jak a kým jsou data shromažďována;
+- kladení otázek, co data ukazují a co neukazují;
+- analýza vztahů a vyvozování závěrů založených na důkazech;
+- rozpoznávání zkreslení při sběru nebo interpretaci dat;
+- zvažování etického používání dat, zejména osobních údajů.
 
-### Datová gramotnost napříč předměty
+[NCES – publikace k datové gramotnosti (PDF)](https://nces.ed.gov/Pubs2024/NFES2024079.pdf).
 
-- **Matematika:** analyzovat reálné datové soubory a ptát se: „Jaké trendy v těchto datech vidíme?“ nebo „Co v těchto informacích může chybět?“
-- **Přírodovědné předměty:** navrhovat jednoduchá šetření, sbírat data a zvažovat proměnlivost a možná zkreslení v pokusech.
-- **Český jazyk a literatura:** kriticky posuzovat používání dat v argumentačních textech, reklamách a médiích.
-- **Společenské vědy:** interpretovat historická či demografická data, ptát se na zdroje a diskutovat o využití dat při rozhodování.
+**v předmětech** 
 
-Zdroj ke snímku 4: [Proč školy potřebují datovou gramotnost – eSchool News](https://www.eschoolnews.com/innovative-teaching/2025/04/23/k-12-educators-must-prioritize-data-literacy/).
+- ***Matematika:*** analyzovat reálné datové soubory a ptát se: „Jaké trendy v těchto datech vidíme?“ nebo „Co v těchto informacích může chybět?“
+- ***Přírodovědné předměty:*** navrhovat jednoduchá šetření, sbírat data a zvažovat proměnlivost a možná zkreslení v pokusech.
+- ***Český jazyk a literatura:*** kriticky posuzovat používání dat v argumentačních textech, reklamách a médiích.
+- ***Společenské vědy:*** interpretovat historická či demografická data, ptát se na zdroje a diskutovat o využití dat při rozhodování.
+
+[Proč školy potřebují datovou gramotnost – eSchool News](https://www.eschoolnews.com/innovative-teaching/2025/04/23/k-12-educators-must-prioritize-data-literacy/).
 
 ## Konkrétní příklady do výuky
 
-Příklady z prezentace kombinují **aktivní měření, popisnou statistiku, ekonomická data, spotřebu energií a práci s otevřenými daty**.
 
 ### Práce s pásmem, metrem, váhou a stopkami
 
