@@ -26,7 +26,22 @@ knitr::opts_chunk$set(echo = TRUE, warning = FALSE, message = FALSE)
 > **Chaloupky Kněžice • Botanický ústav AV ČR, v. v. i.**\
 > **Kontakt:** [matej.man\@chaloupky.cz](mailto:matej.man@chaloupky.cz)
 
-## Datová gramotnost
+# Software
+Pro dnešní workshop budeme potřebovat nainstalovat 3 programy. Volně dostupné, zdarma. Pokud je nemáte nainstalované, prosím stáhněte si je a nainstalujte v průběhu úvodní teorie. 
+
+**R a RStudio**
+
+- [Stáhnout R](https://cran.r-project.org/) – programovací jazyk pro statistickou analýzu dat.
+- [Stáhnout RStudio](https://docs.posit.co/ide/user/download.html) – prostředí pro práci s jazykem R.
+- 🎬 [Videonávod na instalaci R a RStudia](https://youtu.be/_e5PxQVSjXo?si=KhFrWcLtvf9ruF9g)
+
+**QGIS**
+
+- [Stáhnout QGIS](https://qgis.org/download/?u) – program pro práci s geografickými daty a tvorbu map.
+- 🎬 [Videonávod na instalaci QGIS](https://youtu.be/Ku3VXoqrzUU?si=Ea-Peiyz1gHk3IMc)
+
+
+# Datová gramotnost
 
 #### Informační gramotnost
 
@@ -57,7 +72,7 @@ Ve školním kontextu znamená datová gramotnost více než jen čtení grafů 
 
 [Proč školy potřebují datovou gramotnost – eSchool News](https://www.eschoolnews.com/innovative-teaching/2025/04/23/k-12-educators-must-prioritize-data-literacy/)
 
-## Příklady do výuky
+# Příklady do výuky
 
 ### Práce s měřidly
 
@@ -212,52 +227,76 @@ Vezměte (anonymizovanou) kopii vyúčtování za elektřinu a zkoumejte:
 - [Průměrná spotřeba elektřiny v rodinném domě – ČEZ Akademie](https://www.cezakademie.cz/cs/clanky/jaka-je-prumerna-spotreba-elektriny-v-rodinnem-dome-236597)
 - [Průměrná spotřeba elektřiny v bytě – ČEZ Akademie](https://www.cezakademie.cz/cs/clanky/prumerna-spotreba-elektriny-v-bytech-21-a-31-jak-usetrit-208667)
 
-## Kde hledat otevřená data
+# Otevřená data  
 
-### Rozpočty obcí, demografie a smlouvy
+[**Národní katalog otevřených dat**](https://data.gov.cz/datov%C3%A9-sady)  
 
-- [**Data obcí**](https://www.dataobce.cz/) – obecní rozpočty a demografické údaje. Co se ve vaší obci změnilo a s čím to může souviset?
-- [**Registr smluv**](https://smlouvy.gov.cz/vyhledavani) – vyhledávání veřejně zveřejňovaných smluv, prostor pro ověřování a veřejnou kontrolu.
+- Centrální místo pro vyhledávání veřejně dostupných datových sad v ČR.
+- Ministerstva, státní úřady, kraje, obce a další veřejné instituce.
+- Data o obyvatelstvu, školství, dopravě, životním prostředí, veřejných financích, zemědělství aj.
+- Strojově čitelná data (CSV, XML, RDF, JSON), která lze stáhnout a dále zpracovávat.
+- Využitelná pro analýzy, grafy, mapy, porovnávání regionů, sledování trendů, ověřování tvrzení a veřejná kontrola.
+- Trochu nepřehledná změť všeho, někdy dost náročné formáty a struktura.  
 
-### Životní prostředí
+## Demografie a finance
 
-- [**EIA – posuzování vlivů na životní prostředí**](https://portal.cenia.cz/eiasea/view/eia100_cr) – velké projekty v okolí a jejich posuzování.
-- [**Znečišťovatelé.cz**](https://znecistovatele.cz/) – přehled a vizualizace údajů z Integrovaného registru znečišťování.
+- [**Data obcí**](https://www.dataobce.cz/)
+   - Obecní rozpočty a demografické údaje.
+   - Jaká je řádově výše rozpočtu naší obce?
+   - Kde se ty peníze berou a co všechno se z toho platí?
+   - Co se ve vaší obci změnilo a s čím to může souviset?
 
-### Český statistický úřad a ČHMÚ
+- [**Registr smluv**](https://smlouvy.gov.cz/vyhledavani)
+  - Vyhledávání veřejně zveřejňovaných smluv.
+  - Prostor pro ověřování a veřejnou kontrolu.
+  - Kdo, co a za kolik dodává naší škole, obci, kraji?
+  - Komu konkrétní firma dodává jaké služby?
+  - Ministerstva, státní úřady, státní podniky, kraje, obce a města s rozšířenou působností (malé obce ne), veřejné vysoké školy, příspěvkové organizace, veřejné výzkumné instituce, společnosti, v nichž má stát nebo územní samospráva většinovou majetkovou účast, zdravotní pojišťovny nebo Česká televize.
 
-**Český statistický úřad (ČSÚ):**
+- [**Český statistický úřad - DataStat**](https://data.csu.gov.cz/datastat) 
+  - Interaktivní aktuální datové sady( ca 2013–2026).
+  - Interaktivní, ale ne příliš použitelné pro prezentaci, ani ne příliš vhodné pro datové úkoly (obtížná struktura a formát)
+  - Často absolutní hodnoty, nejsou standardizované např. přes počty obyvatel.
+  
+- [**Český statistický úřad - Česko od roku 1989**](https://csu.gov.cz/produkty/cesko-od-roku-1989-v-cislech-aktualizace-27-8-2026#03)
+  - Historická data a tabulky.
+  - Statické, ale dosti podrobné a přehledné.
+  - Vhodné pro datové úkoly žáků. 
 
-- [DataStat – interaktivní aktuální datové sady](https://data.csu.gov.cz/datastat) (v prezentaci uvedeno období přibližně 2013–2026).
-- [Česko od roku 1989 v číslech](https://csu.gov.cz/produkty/cesko-od-roku-1989-v-cislech-aktualizace-27-8-2026#03) – historická data a tabulky.
 
-**Český hydrometeorologický ústav (ČHMÚ):**
+## Životní prostředí
 
-- [Otevřená data o počasí](https://opendata.chmi.cz/) – podle prezentace data od roku 1960.
+[**EIA – posuzování vlivů na životní prostředí**](https://portal.cenia.cz/eiasea/view/eia100_cr)  
+
+- velké projekty v okolí a jejich posuzování.
+- kompletní dokumentace průmyslových staveb, technologie, plány výkresy
+- vyhledávání co se chystá v okolí, nebo porozumění tomu co již v okolí funguje
+
+[**Znečišťovatelé.cz**](https://znecistovatele.cz/)  
+
+- přehled a vizualizace údajů z Integrovaného registru znečišťování.
+- kolik a jakých znečišťujících látek daný subjekt vypouští do vody, půdy, ovzduší, odpadu
+
+
+[**Otevřená data o počasí**](https://opendata.chmi.cz/)  
+
+- měření dosupná pro více než 1 200 měřících stanic od roku 1960 do současnosti  
+- ne všechny stanice mají kompletní datovou řadu
+- ne na všech stanicích se měří teplota. Někde pouze srážky, nebo sníh...
+- velice užitečný a datově bohatý zdroj, ale dosti složitý formát a struktura. 
 - [Umístění meteorologických měřicích stanic](https://www.chmi.cz/namerena-data/umisteni-mericich-stanic/meteorologicke?c=50.0000,15.8258,7.2429&l=kraje,vse,ZTM).
 
-*Námět:* Najděte údaje pro vlastní obec či nejbližší meteorologickou stanici. Zeptejte se, jak byla data pořízena, co přesně znamenají a co z nich nelze určit.
+## Mapy
 
-## Bezplatný software
 
-### R a RStudio
+**WMS**
+**Open Street Maps**
+**AOPK**
+**CUZK**
 
-R je nástroj pro **analýzu dat, statistické výpočty a vizualizace**. RStudio poskytuje pohodlné prostředí pro psaní a spouštění kódu i tvorbu R Markdownu.
+# Zpracování dat
+Excel, R, QGIS
 
-- [Stáhnout R (CRAN)](https://cran.r-project.org/)
-- [Stáhnout RStudio](https://docs.posit.co/ide/user/download.html)
-
-### QGIS
-
-QGIS slouží ke **zpracování a vizualizaci geografických dat**, prostorovým analýzám a tvorbě map.
-
-- [Stáhnout QGIS](https://qgis.org/download/)
-
-------------------------------------------------------------------------
-
-## R v datové gramotnosti – prostor pro další doplnění
-
-*Tato a následující kapitola jsou nově navrženým rozšířením, nejsou doslovným obsahem původní prezentace. Příklady jsou záměrně jednoduché a fungují bez dalších R balíčků.*
 
 ### Proč má R ve výuce smysl?
 
