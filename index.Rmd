@@ -227,16 +227,8 @@ Vezměte (anonymizovanou) kopii vyúčtování za elektřinu a zkoumejte:
 - [Průměrná spotřeba elektřiny v rodinném domě – ČEZ Akademie](https://www.cezakademie.cz/cs/clanky/jaka-je-prumerna-spotreba-elektriny-v-rodinnem-dome-236597)
 - [Průměrná spotřeba elektřiny v bytě – ČEZ Akademie](https://www.cezakademie.cz/cs/clanky/prumerna-spotreba-elektriny-v-bytech-21-a-31-jak-usetrit-208667)
 
-# Otevřená data  
-
-[**Národní katalog otevřených dat**](https://data.gov.cz/datov%C3%A9-sady)  
-
-- Centrální místo pro vyhledávání veřejně dostupných datových sad v ČR.
-- Ministerstva, státní úřady, kraje, obce a další veřejné instituce.
-- Data o obyvatelstvu, školství, dopravě, životním prostředí, veřejných financích, zemědělství aj.
-- Strojově čitelná data (CSV, XML, RDF, JSON), která lze stáhnout a dále zpracovávat.
-- Využitelná pro analýzy, grafy, mapy, porovnávání regionů, sledování trendů, ověřování tvrzení a veřejná kontrola.
-- Trochu nepřehledná změť všeho, někdy dost náročné formáty a struktura.  
+# Otevřená data - web
+Otevřená data, která jsou prezentovaná interaktivně na internetu a k jejich prohlížení a interpretaci nám stačí webový prohlížeč. Poskytovatel je pro nás zpracoval a interpretoval. Možnosti vlastní analýzy a interpretace jsou omezené.    
 
 ## Demografie a finance
 
@@ -250,18 +242,12 @@ Vezměte (anonymizovanou) kopii vyúčtování za elektřinu a zkoumejte:
   - Vyhledávání veřejně zveřejňovaných smluv.
   - Prostor pro ověřování a veřejnou kontrolu.
   - Kdo, co a za kolik dodává naší škole, obci, kraji?
-  - Komu konkrétní firma dodává jaké služby?
   - Ministerstva, státní úřady, státní podniky, kraje, obce a města s rozšířenou působností (malé obce ne), veřejné vysoké školy, příspěvkové organizace, veřejné výzkumné instituce, společnosti, v nichž má stát nebo územní samospráva většinovou majetkovou účast, zdravotní pojišťovny nebo Česká televize.
 
 - [**Český statistický úřad - DataStat**](https://data.csu.gov.cz/datastat) 
   - Interaktivní aktuální datové sady( ca 2013–2026).
   - Interaktivní, ale ne příliš použitelné pro prezentaci, ani ne příliš vhodné pro datové úkoly (obtížná struktura a formát)
   - Často absolutní hodnoty, nejsou standardizované např. přes počty obyvatel.
-  
-- [**Český statistický úřad - Česko od roku 1989**](https://csu.gov.cz/produkty/cesko-od-roku-1989-v-cislech-aktualizace-27-8-2026#03)
-  - Historická data a tabulky.
-  - Statické, ale dosti podrobné a přehledné.
-  - Vhodné pro datové úkoly žáků. 
 
 
 ## Životní prostředí
@@ -272,21 +258,144 @@ Vezměte (anonymizovanou) kopii vyúčtování za elektřinu a zkoumejte:
 - kompletní dokumentace průmyslových staveb, technologie, plány výkresy
 - vyhledávání co se chystá v okolí, nebo porozumění tomu co již v okolí funguje
 
+[**Envirometer - CENIA**](https://www.envirometr.cz/data)
+
+- monotematické výstupy s informacemi o źivotním prostředí
+- odpady, energetika, lesy, znečištění, klima... 
+
 [**Znečišťovatelé.cz**](https://znecistovatele.cz/)  
 
 - přehled a vizualizace údajů z Integrovaného registru znečišťování.
 - kolik a jakých znečišťujících látek daný subjekt vypouští do vody, půdy, ovzduší, odpadu
 
 
+## Mapy - web
+
+### ČUZK - Český úřad zeměměřický a katastrální
+
+* [Analýzy výškopisu](https://ags.cuzk.cz/geoprohlizec/) \
+<a href="./assets/dmr5g.PNG" target="_blank">
+  <img src="./assets/dmr5g.PNG" width="500" style="margin-left:20px;" alt="dmr5g" />
+</a>
+    * Produkty -> ZABAGED výškopis DMR 5g = digitální model reliéfu 5. generace \
+    Dobrý pomocník pro hledání terénních zajímavostí - vidí i do lesa \
+    Po kliknutí na ... v seznamu vrstev vpravo prozkoumat: \
+    Režim prolnutí - násobit \
+    Rastrové funkce - GrayscaleHillshadeZ10 (10x znásobené převýšení) \
+   
+    
+* [Archivní mapy](https://ags.cuzk.gov.cz/archiv/) \
+<a href="./assets/chaloupky1949.PNG" target="_blank">
+  <img src="./assets/chaloupky1949.PNG" width="500" style="margin-left:20px;" alt="chaloupky 1949" />
+</a>
+    * Archivní mapy - Müllerova mapa Čech a Moravy, Císařské otisky
+    * Letecké měřické snímky (1936 - 2024) \
+    vlevo nahoře - vyhledat archiválie zadáním místa v mapě \
+    Klik do mapy - vlevo se zobrazí jednotlivé snímky \
+    Po kliknutí na snímek - přiblížit na místo zájmu \
+    Území ČR je pokryté nespojitě \
+
+### ČGS - Česká geologická služba
+
+
+* [Významné geologické lokality](https://mapy.geology.cz/geologicke_lokality/) \
+* [Důlní díla a poddolování](https://mapy.geology.cz/dulni_dila_poddolovani/) \
+<a href="./assests/dul.PNG" target="_blank">
+  <img src="./assets/dul.PNG" width="500" style="margin-left:20px;" alt="dul" />
+</a>
+* [Vrtná prozkoumanost](https://mapy.geology.cz/vrtna_prozkoumanost/) \
+<a href="./assets/vrt.PNG" target="_blank">
+  <img src="./assets/vrt.PNG" width="500" style="margin-left:20px;" alt="vrt" />
+</a>
+
+### LČR - Lesy České republiky
+
+* [Lesní hospodářský plán](https://geoportal.lesycr.cz/itc/?serverconf=default&wmcid=882) \
+  Dobrý zdroj informací o lesních cestách, které v jiných mapách nenajdete \
+  <a href="./assets/lhp.PNG" target="_blank">
+  <img src="./assets/lhp.PNG" width="500" style="margin-left:20px;" alt="vrt" />
+</a>
+
+### OSM - Open Street Map
+
+ - https://www.openstreetmap.org/ \ 
+ 
+<a href="./assets/osm.PNG" target="_blank">
+  <img src="./assets/osm.PNG" width="500" style="margin-left:20px;" alt="vrt" />
+</a>
+- Mapa vytvářená komunitou - trochu jako Wikipedia akorát mapa. 
+- Každý může do mapy přispět, upravit, opravit a použít dle svého uvážení \   
+* [Seznam příkladů renderování OSM](https://wiki.openstreetmap.org/wiki/List_of_OSM-based_services)
+* [Stamen maps](https://maps.stamen.com/)
+* [Schearzplan - business založený na OSM](https://schwarzplan.eu/en/siteplan-and-figure-ground-plan-prague/)
+* [Naše místa - business založený na OSM](https://www.nasemista.cz/#gallery)
+
+
+# otevřená data - "surová"
+
+Otevřená data, která poskytovatel nabízí v "surové" podobě. Často tabulky či georeferencované (mapové) podobě. K jejich prohlížení a interpretaci si zpravidla nevystačím s webovým prohlížečem. Musíme si je z internetu stáhnout a zpracovat pomocí vhodného software. Jejich interpretace je na nás. 
+
+[**Národní katalog otevřených dat**](https://data.gov.cz/datov%C3%A9-sady)  
+
+- Centrální místo pro vyhledávání veřejně dostupných datových sad v ČR.
+- Ministerstva, státní úřady, kraje, obce a další veřejné instituce.
+- Data o obyvatelstvu, školství, dopravě, životním prostředí, veřejných financích, zemědělství aj.
+- Strojově čitelná data (CSV, XML, RDF, JSON), která lze stáhnout a dále zpracovávat.
+- Využitelná pro analýzy, grafy, mapy, porovnávání regionů, sledování trendů, ověřování tvrzení a veřejná kontrola.
+- Trochu nepřehledná změť všeho, někdy dost náročné formáty a struktura.  
+
+[**Český statistický úřad - Česko od roku 1989**](https://csu.gov.cz/produkty/cesko-od-roku-1989-v-cislech-aktualizace-27-8-2026#03)
+  - Historická data a tabulky.
+  - Statické, ale dosti podrobné a přehledné.
+  - Vhodné pro datové úkoly žáků. 
+
 [**Otevřená data o počasí**](https://opendata.chmi.cz/)  
 
 - měření dosupná pro více než 1 200 měřících stanic od roku 1960 do současnosti  
-- ne všechny stanice mají kompletní datovou řadu
+- [ne všechny stanice mají kompletní datovou řadu](https://raw.githubusercontent.com/manmatej/chmu-process/refs/heads/master/airTmean.jpg) 
 - ne na všech stanicích se měří teplota. Někde pouze srážky, nebo sníh...
 - velice užitečný a datově bohatý zdroj, ale dosti složitý formát a struktura. 
 - [Umístění meteorologických měřicích stanic](https://www.chmi.cz/namerena-data/umisteni-mericich-stanic/meteorologicke?c=50.0000,15.8258,7.2429&l=kraje,vse,ZTM).
+  
+  
+## Příklad I. ČSÚ
+Pojďme se podívat, jak se v historii měnila cena vybraného zboží, co bylo drahé a luxusní dříve a co je dnes. Kombinace dat o cenách zboží a průměrných hrubých mzdách. Relativní porovnání, aneb: *jó to za nás stál litr benzinu 8 Kč....*
 
-## Mapy
+- [Míra inflace, vývoj spotřebitelských cen vybraných výrobků v České republice (data 1989 - 2026)](https://csu.gov.cz/docs/107508/c4467313-c4dd-3033-3008-cf003c0e8392/32018126_0304.xlsx?version=1.0)
+- 
+
+
+# Mapy - GIS
+- dibavod
+- aopk
+
+
+## QGIS
+https://qgis.org/ \
+GIS = geografický informační systém (software) \
+QGIS = konkrétní software - freeware (zdarma) \
+
+* Software pro prohlížení a tvorbu map, sběr a úpravu mapových dat, přípravu map 
+k tisku, mapové analýzy, prostorové a geografické výpočty.
+* Nejpoužívanější na světě (společně s komerčním ESRI)
+* Modulární - možnost připojit další SW (statistický, skriptovací...)
+* Existuje řada zásuvných modulů (pluginů)
+* obrovská uživatelská základna (podpora, návody, kurzy, videa)
+    * CZ [GIS Mentors](https://gismentors.cz/)
+    * CZ [GIS pro Biologické Aplikace](https://labgis.ibot.cas.cz/teaching/)
+    * EN [How to install - video](https://youtu.be/lRWHo_3kWEY?si=LlsseRh_Mq-ZPtIv)
+    * EN [QGIS Tutorials](https://www.qgistutorials.com/en/index.html)
+
+### Zdroje dat pro GIS
+* Stahování OSM [Geofabrik](https://download.geofabrik.de/)
+* Stahování OSM přímo v QGIS plugin [quickOSM](https://plugins.qgis.org/plugins/QuickOSM/)
+* Globální data [Natural Earth](https://www.naturalearthdata.com/)
+* CZ základní mapa 1:50 000 [Data 50](https://ags.cuzk.gov.cz/geoprohlizec/?atom=data50)
+* [kartografická vizualizace ČUZK QGIS](https://geoportal.cuzk.gov.cz/Dokumenty/data200_qgis.zip) 
+  * kopírování symbologie přetáhování prvků (drag & drop) z jednoho okna QGOS do druhého
+  * WMS vrstvy - podkladové mapy
+  * symbology - rendering - multiply
+
 
 
 **WMS**
