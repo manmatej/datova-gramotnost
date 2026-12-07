@@ -322,17 +322,14 @@ Otevřená data, která jsou prezentovaná interaktivně na internetu a k jejich
 ### OSM - OpenStreetMap
 
 - [https://www.openstreetmap.org/](https://www.openstreetmap.org/){target="_blank" rel="noopener noreferrer"} 
-
  <a href="./assets/osm.PNG" target="_blank">
   <img src="./assets/osm.PNG" width="500" style="margin-left:20px;" alt="vrt" />
 </a>
-
 - Mapa vytvářená komunitou - trochu jako Wikipedia, akorát mapa. 
 - Každý může do mapy přispět, upravit, opravit a použít dle svého uvážení 
-- [Seznam příkladů renderování OSM](https://wiki.openstreetmap.org/wiki/List_of_OSM-based_services){target="_blank" rel="noopener noreferrer"}
-- [Stamen maps](https://maps.stamen.com/){target="_blank" rel="noopener noreferrer"}
-- [Schwarzplan - business založený na OSM](https://schwarzplan.eu/en/siteplan-and-figure-ground-plan-prague/){target="_blank" rel="noopener noreferrer"}
-- [Naše místa - business založený na OSM](https://www.nasemista.cz/#gallery){target="_blank" rel="noopener noreferrer"}
+  - [Seznam příkladů renderování OSM](https://wiki.openstreetmap.org/wiki/List_of_OSM-based_services){target="_blank" rel="noopener noreferrer"}
+  - [Schwarzplan - business založený na OSM](https://schwarzplan.eu/en/siteplan-and-figure-ground-plan-prague/){target="_blank" rel="noopener noreferrer"}
+  - [Naše místa - business založený na OSM](https://www.nasemista.cz/#gallery){target="_blank" rel="noopener noreferrer"}
 
 
 # Otevřená data - "surová"
