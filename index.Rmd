@@ -39,6 +39,8 @@ Pro dnešní workshop budeme potřebovat nainstalovat 3 programy. Volně dostupn
 
 - [Stáhnout QGIS](https://qgis.org/download/?u) – program pro práci s geografickými daty a tvorbu map.
 - 🎬 [Videonávod na instalaci QGIS](https://youtu.be/Ku3VXoqrzUU?si=Ea-Peiyz1gHk3IMc)
+- Pro Windows 11 bude možná nutné dočasně povolit instalaci open source aplikací `Start → Zabezpečení Windows → Řízení aplikací a prohlížečů → Nastavení inteligentního řízení aplikací → Vypnuto` a také `Zabezpečení Windows → Řízení aplikací a prohlížečů → Nastavení ochrany na základě reputace → Kontrolovat aplikace a soubory → Vypnuto` Po instalci zase zapnout.
+- Pro starší počítače (např ty s Windows 7 a starší) bude možná potřeba použít instalační soubory 32bit k sipozici u lektora na USB disku. 
 
 
 # Datová gramotnost
@@ -345,9 +347,10 @@ Otevřená data, která poskytovatel nabízí v "surové" podobě. Často tabulk
 - Trochu nepřehledná změť všeho, někdy dost náročné formáty a struktura.  
 
 [**Český statistický úřad - Česko od roku 1989**](https://csu.gov.cz/produkty/cesko-od-roku-1989-v-cislech-aktualizace-27-8-2026#03)
-  - Historická data a tabulky.
-  - Statické, ale dosti podrobné a přehledné.
-  - Vhodné pro datové úkoly žáků. 
+
+- Historická data a tabulky.
+- Statické, ale dosti podrobné a přehledné.
+- Vhodné pro datové úkoly žáků. 
 
 [**Otevřená data o počasí**](https://opendata.chmi.cz/)  
 
@@ -358,11 +361,78 @@ Otevřená data, která poskytovatel nabízí v "surové" podobě. Často tabulk
 - [Umístění meteorologických měřicích stanic](https://www.chmi.cz/namerena-data/umisteni-mericich-stanic/meteorologicke?c=50.0000,15.8258,7.2429&l=kraje,vse,ZTM).
   
   
-## Příklad I. ČSÚ
-Pojďme se podívat, jak se v historii měnila cena vybraného zboží, co bylo drahé a luxusní dříve a co je dnes. Kombinace dat o cenách zboží a průměrných hrubých mzdách. Relativní porovnání, aneb: *jó to za nás stál litr benzinu 8 Kč....*
+## Příklad I. Kupní síla
+Pojďme se podívat, jak se v historii měnila cena vybraného zboží, co bylo drahé a luxusní dříve a co je dnes. Kombinace dat o cenách zboží a průměrných hrubých mzdách. Relativní porovnání. Data Českého statistického úřadu.  
 
-- [Míra inflace, vývoj spotřebitelských cen vybraných výrobků v České republice (data 1989 - 2026)](https://csu.gov.cz/docs/107508/c4467313-c4dd-3033-3008-cf003c0e8392/32018126_0304.xlsx?version=1.0)
-- 
+> jó to za nás stál litr benzinu 8 Kč....
+
+- [Míra inflace, vývoj spotřebitelských cen vybraných výrobků v České republice (data 1989 - 2026)](https://csu.gov.cz/docs/107508/c4467313-c4dd-3033-3008-cf003c0e8392/32018126_0304.xlsx?version=1.0)  
+- [Průměrná hrubá měsíční mzda zaměstnanců v nár. hospodářství ČR (data 1993 - 2009)](https://csu.gov.cz/docs/107508/fd0fa62b-6dda-8646-e2a4-f7f55adee459/32018122_0503.xlsx?version=1.0)   
+- [Průměrná hrubá měsíční mzda zaměstnanců v národním hospodářství (data 2005 - 2025)](https://csu.gov.cz/docs/107508/7ae14b15-4920-3f42-4e78-9ade38104210/32018126_0506.xlsx?version=1.0)  
+
+### Excel
+- Otevřete soubory s údaji o mzdách 1993-2009 a 2005-2025 
+- zkopírujte hodnoty z řádku **Úhrnem**.
+- Umístěte obě časové řady pod sebe tak, aby si odpovídaly jednotlivé roky.
+- Údaje v letech 2005–2009 se překrývají, ale jejich hodnoty se liší (jiná metodika sběru dat ČSÚ).
+- Vytvořte nový řádek a pomocí funkce `=PRŮMĚR(...)` vypočítejte průměr z dostupných hodnot pro každý rok.
+- Otevřete soubor s údaji o cenách.
+- Zkopírujte vytvořenou časovou řadu mezd do prázdného řádku pomocí možnosti Vložit pouze hodnoty.  
+
+**Kolik si koupím za průměrnou mzdu**  
+
+- Pod původní tabulkou vytvořte druhou tabulku se stejnými názvy výrobků, jednotkami a roky.
+- Vypočítejte, kolik jednotek daného výrobku si lze za průměrnou měsíční mzdu koupit `=(G$4/G7)` pomocí znaku `$` (klávesa F4) zafixujte řádek obsahující mzdy.
+- Roztáhněte vzorec doprava přes všechny roky a následně dolů přes všechny výrobky.
+- Označte hodnoty jednoho výrobku v nově vytvořené tabulce.
+- Zvolte `Domů → Podmíněné formátování → Barevné škály`.
+- Vyberte škálu, ve které zelená představuje vysoké hodnoty a červená nízké hodnoty. Postup zopakujte pro další řádky. Pozor - barevnou škálu aplikujte na každý řádek samostatně, nikoliv na celou tabulku najednou.
+
+**Normalizace hodnot (1993 = 100) příprava pro graf**
+
+- Pod druhou tabulkou vytvořte třetí tabulku se stejnou strukturou.
+- Každou hodnotu vydělte hodnotou stejného výrobku z roku 1993 a vynásobte číslem 100.`=(G90/$G90*100)`
+
+Význam výsledných hodnot:
+
+| Hodnota | Interpretace                                |
+| ------- | ------------------------------------------- |
+| 50      | Koupíme si o polovinu méně                  |
+| 100     | Koupíme si stejné množství jako v roce 1993 |
+| 150     | Koupíme si o 50 % více                      |
+| 200     | Koupíme si dvojnásobné množství             |
+| 300     | Koupíme si trojnásobné množství             |
+
+**Vytvoření spojnicového grafu**  
+
+- Z normalizované tabulky vyberte několik výrobků, které chcete porovnat.
+- Zkopírujte vybraná data včetně názvů výrobků a roků.
+- Vložte pouze hodnoty (zbavím se vzorce)
+- Kopírovat hodnoty a pomocí funkce `Vložit jinak → Transponovat` zaměňte řádky a sloupce.
+- Roky nyní budou v prvním sloupci a jednotlivé výrobky v dalších sloupcích.
+- `Vložení → Spojnicový graf` a vyberte oblast dat.
+
+**Interpretace a diskuse**  
+
+- Které výrobky jsou dnes dostupnější než v roce 1993?
+- Které výrobky se naopak staly méně dostupnými?
+- Kdy docházelo k největším změnám kupní síly?
+- Znamená růst ceny automaticky zhoršení dostupnosti výrobku?
+- Jaký je rozdíl mezi vývojem cen a vývojem kupní síly?
+
+### RStudio
+- stejná vstupní data, 3 excel soubory ČSÚ
+- [Skript zde!](./materialy/01_kupni_sila.R)
+
+## Příklad II. Data o počasí
+
+> od roku 2026 již globální oteplování neexistuje....
+
+- data ze stanice Jihlava (potřebuji znát národní kód stanice) 
+- [**B2JIHL01**](https://www.chmi.cz/namerena-data/merici-stanice/meteorologicke/b2jihl01-jihlava-hruskove-dvory?zalozka=teplota&c=49.4064%2C15.6164%2C11.0000&l=kraje%2Cteplota%2CZTM#zahlavi) a podle něj hledat [**v metadatech kód WSI**](https://opendata.chmi.cz/meteorology/climate/historical/metadata/meta1.json)
+- našel jsem kódy **0-203-0-11661** a **0-203-0-41601049001**
+- tam si stáhnu historická denní data pro danou stanici - 2 soubory: [starší](https://opendata.chmi.cz/meteorology/climate/historical/data/daily/dly-0-203-0-11661.json) a [novější](https://opendata.chmi.cz/meteorology/climate/historical/data/daily/dly-0-203-0-41601049001.json). 
+
 
 
 # Mapy - GIS
