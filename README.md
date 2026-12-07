@@ -2,6 +2,8 @@
 
 Materiály k workshopu pro učitele II. stupně ZŠ a SŠ, pořádanému na Krajském úřadě Kraje Vysočina 8. a 10. 12. 2026.
 
+https://manmatej.github.io/datova-gramotnost/ 
+
 **Obsah workshopu**
 - Datová gramotnost a praktické příklady do výuky.
 - Statistika, finanční gramotnost a práce s daty.
