@@ -2051,20 +2051,21 @@ sloupcích.</li>
 <p>od roku 2026 již globální oteplování neexistuje….</p>
 </blockquote>
 <ul>
-<li>data ze stanice Jihlava (potřebuji znát národní kód stanice)</li>
-<li><a href="https://www.chmi.cz/namerena-data/merici-stanice/meteorologicke/b2jihl01-jihlava-hruskove-dvory?zalozka=teplota&amp;c=49.4064%2C15.6164%2C11.0000&amp;l=kraje%2Cteplota%2CZTM#zahlavi" target="_blank" rel="noopener noreferrer"><strong>B2JIHL01</strong></a>
+<li>data ze stanice Bystřice nad Pernštejnem (potřebuji znát národní kód
+stanice)</li>
+<li><a href="https://www.chmi.cz/namerena-data/merici-stanice/meteorologicke/b2bysp01-bystrice-nad-pernstejnem?zalozka=klima&amp;c=49.5242,16.2540,11.0000&amp;l=kraje,teplota,ZTM" target="_blank" rel="noopener noreferrer"><strong>B2BYSP01</strong></a>
 a podle něj hledat <a href="https://opendata.chmi.cz/meteorology/climate/historical/metadata/meta1.json" target="_blank" rel="noopener noreferrer"><strong>v metadatech kód
 WSI</strong></a></li>
-<li>našel jsem kódy <strong>0-203-0-11661</strong> a
-<strong>0-203-0-41601049001</strong></li>
-<li>tam si stáhnu historická denní data pro danou stanici - 2 soubory:
-<a href="https://opendata.chmi.cz/meteorology/climate/historical/data/daily/dly-0-203-0-11661.json" target="_blank" rel="noopener noreferrer">starší</a> a <a href="https://opendata.chmi.cz/meteorology/climate/historical/data/daily/dly-0-203-0-41601049001.json" target="_blank" rel="noopener noreferrer">novější</a>.</li>
+<li>našel jsem kód <strong>0-203-0-11686</strong></li>
+<li>tam si stáhnu <a href="https://opendata.chmi.cz/meteorology/climate/historical/data/daily/dly-0-203-0-11686.json" target="_blank" rel="noopener noreferrer">historická denní data pro
+danou stanici</a></li>
 </ul>
 <pre><code>A teď to zkusme nechat na AI. Můžeme přímo data z meteostanice vložit do
 promptu a popsat, co chceme mít za výstup, vyžádat si R skript, který nám ten
 výstup vrátí. Nechceme tedy, aby AI přímo data zpracovala (i když to jde také),
 ale chceme vytvořit skript, který to udělá. Ten pak můžeme upravit, znovu
 použít, sdílet, korigovat... </code></pre>
+<p>vstupní data můžeme zkusit vyměnit za stanici třeba <a href="https://opendata.chmi.cz/meteorology/climate/historical/data/daily/dly-0-203-0-11656.json" target="_blank" rel="noopener noreferrer">Havlíčkův Brod</a>.</p>
 </div>
 </div>
 <div id="mapy---gis" class="section level1">
@@ -2103,6 +2104,27 @@ skriptovací…)</li>
 <li>CZ <a href="https://gismentors.cz/" target="_blank" rel="noopener noreferrer">GIS Mentors</a></li>
 <li>CZ <a href="https://labgis.ibot.cas.cz/teaching/" target="_blank" rel="noopener noreferrer">GIS pro Biologické Aplikace</a></li>
 <li>EN <a href="https://www.qgistutorials.com/en/index.html" target="_blank" rel="noopener noreferrer">QGIS Tutorials</a></li>
+</ul></li>
+</ul>
+</div>
+<div id="pluginszásuvné-moduly" class="section level3">
+<h3>Plugins/Zásuvné moduly</h3>
+<ul>
+<li>NextGIS QuickMapServices
+<ul>
+<li>Podkladové mapy (abych věděl kde na globu jsem)</li>
+</ul></li>
+<li>Spreadsheet Layers
+<ul>
+<li>Nahrávání souřadnic (Lon,Lat) z tabulky v excelu</li>
+</ul></li>
+<li>ImportPhotos
+<ul>
+<li>Geo tagované fotky z mobilu převede na body do mapy</li>
+</ul></li>
+<li>DEMto3D
+<ul>
+<li>Digitální model terénu pro tisk na 3D tiskárně</li>
 </ul></li>
 </ul>
 </div>

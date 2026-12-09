@@ -427,10 +427,10 @@ Význam výsledných hodnot:
 
 > od roku 2026 již globální oteplování neexistuje....
 
-- data ze stanice Jihlava (potřebuji znát národní kód stanice) 
-- [**B2JIHL01**](https://www.chmi.cz/namerena-data/merici-stanice/meteorologicke/b2jihl01-jihlava-hruskove-dvory?zalozka=teplota&c=49.4064%2C15.6164%2C11.0000&l=kraje%2Cteplota%2CZTM#zahlavi){target="_blank" rel="noopener noreferrer"} a podle něj hledat [**v metadatech kód WSI**](https://opendata.chmi.cz/meteorology/climate/historical/metadata/meta1.json){target="_blank" rel="noopener noreferrer"}
-- našel jsem kódy **0-203-0-11661** a **0-203-0-41601049001**
-- tam si stáhnu historická denní data pro danou stanici - 2 soubory: [starší](https://opendata.chmi.cz/meteorology/climate/historical/data/daily/dly-0-203-0-11661.json){target="_blank" rel="noopener noreferrer"} a [novější](https://opendata.chmi.cz/meteorology/climate/historical/data/daily/dly-0-203-0-41601049001.json){target="_blank" rel="noopener noreferrer"}. 
+- data ze stanice Bystřice nad Pernštejnem (potřebuji znát národní kód stanice) 
+- [**B2BYSP01**](https://www.chmi.cz/namerena-data/merici-stanice/meteorologicke/b2bysp01-bystrice-nad-pernstejnem?zalozka=klima&c=49.5242,16.2540,11.0000&l=kraje,teplota,ZTM){target="_blank" rel="noopener noreferrer"} a podle něj hledat [**v metadatech kód WSI**](https://opendata.chmi.cz/meteorology/climate/historical/metadata/meta1.json){target="_blank" rel="noopener noreferrer"}
+- našel jsem kód **0-203-0-11686**
+- tam si stáhnu [historická denní data pro danou stanici](https://opendata.chmi.cz/meteorology/climate/historical/data/daily/dly-0-203-0-11686.json){target="_blank" rel="noopener noreferrer"} 
 
 ```
 A teď to zkusme nechat na AI. Můžeme přímo data z meteostanice vložit do
@@ -439,6 +439,7 @@ výstup vrátí. Nechceme tedy, aby AI přímo data zpracovala (i když to jde t
 ale chceme vytvořit skript, který to udělá. Ten pak můžeme upravit, znovu
 použít, sdílet, korigovat... 
 ```
+vstupní data můžeme zkusit vyměnit za stanici třeba [Havlíčkův Brod](https://opendata.chmi.cz/meteorology/climate/historical/data/daily/dly-0-203-0-11656.json){target="_blank" rel="noopener noreferrer"}.
 
 # Mapy - GIS
 Prostorová data jsou trochu jiným typem otevřených dat. Kromě tabulkové informace obsahují také informaci o tom, kde se daná věc nachází. V případě otevřených dat nemluvíme pouze o prohlížení existujících map, ale o možnosti data zpracovat či analyzovat. Můžeme se ptát např. na otázky 
@@ -462,6 +463,16 @@ Prostorová data jsou trochu jiným typem otevřených dat. Kromě tabulkové in
     * CZ [GIS pro Biologické Aplikace](https://labgis.ibot.cas.cz/teaching/){target="_blank" rel="noopener noreferrer"}
     * EN [QGIS Tutorials](https://www.qgistutorials.com/en/index.html){target="_blank" rel="noopener noreferrer"}
 
+### Plugins/Zásuvné moduly
+* NextGIS QuickMapServices
+   * Podkladové mapy (abych věděl kde na globu jsem)
+* Spreadsheet Layers
+   * Nahrávání souřadnic (Lon,Lat) z tabulky v excelu
+* ImportPhotos
+   * Geo tagované fotky z mobilu převede na body do mapy
+* DEMto3D
+   * Digitální model terénu pro tisk na 3D tiskárně
+   
 ### Zdroje dat pro GIS
 
 **Vektor**

@@ -305,7 +305,7 @@ graf                             # Zobrazení grafu s referenční čárou
 
 graf <- graf + scale_x_continuous(breaks = seq(1995, 2025, 5)) # Popisky osy X po 5 letech
 
-graf <- graf + labs(title = "Jak se změnila kupní síla průměrné mzdy?") # Nadpis
+graf <- graf + labs(title = "Něco jinýho") # Nadpis
 
 podnadpis <- paste("Srovnání s rokem", zakladni_rok, "(100)") # Vytvoření podnadpisu
 graf <- graf + labs(subtitle = podnadpis) # Přidání podnadpisu
